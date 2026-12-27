@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=1800&pause=5000&color=58A6FF&center=true&vCenter=true&repeat=false&width=360&lines=Hi%2C+I%27m+Muhammed" alt="Hi, I'm Muhammed" />
+</p>
 
-<!--
-**muhammedoner48/muhammedoner48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study software engineering at Iğdır University. I like building tools that change how I use my computer.
 
-Here are some ideas to get you started:
+Lately, I’ve been working on reducing the delay between speech and translated subtitles in [CanliAltyazi](https://github.com/muhammedoner48/CanliAltyazi). I also built a [virtual keyboard](https://github.com/muhammedoner48/-virtual-keyboard) that lets me type by pinching my fingers in front of a webcam.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages & tools
+
+<img src="https://skillicons.dev/icons?i=python,cs,java,cpp,dart,dotnet,flutter,fastapi,opencv,unity,git,linux&perline=12" width="520" alt="Python, C#, Java, C++, Dart, .NET, Flutter, FastAPI, OpenCV, Unity, Git and Linux" />
+
+### GitHub activity
+
+<img width="54%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muhammedoner48&theme=github_dark" alt="GitHub stats" /> <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=muhammedoner48&theme=github_dark" alt="Languages by repository" />
